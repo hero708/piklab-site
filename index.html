@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>鸿蒙云盘播放器 · PikLab</title>
+<link rel="stylesheet" href="./site.css">
+</head>
+<body>
+<header>
+<a class="brand" href="./index.html"><span class="mark" aria-hidden="true"></span>PikLab</a>
+<nav aria-label="主导航"><a aria-current="page" href="./index.html">首页</a><a href="./privacy.html">隐私政策</a><a href="./terms.html">服务条款</a></nav>
+</header>
+<main><section class="hero">
+<div><div class="kicker">P0　/　内部测试</div>
+<h1>你的云端视频，<br>在鸿蒙上看。</h1>
+<p>PikLab 是一款独立开发的鸿蒙播放器。你可以用测试片源体验双内核播放，也可以在接入开放后，授权读取自己的 PikPak 云盘并选择视频。</p>
+<a class="cta" href="#how">了解测试范围 ↓</a></div>
+<figure aria-label="播放器概念示意图">
+<svg viewBox="0 0 520 405" role="img" aria-label="薄暮下的山脉与湖水，播放器处于暂停状态">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#74bfbe"/><stop offset=".62" stop-color="#ffe6ae"/><stop offset="1" stop-color="#285d74"/></linearGradient>
+<linearGradient id="water" x2="0" y2="1"><stop stop-color="#7bb9b6"/><stop offset="1" stop-color="#0b3049"/></linearGradient>
+</defs>
+<rect width="520" height="405" fill="url(#sky)"/>
+<circle cx="365" cy="126" r="52" fill="#fff5d0"/>
+<path fill="#83adab" d="M0 175L92 150 173 183 294 121 385 183 462 130 520 151V273H0"/>
+<path fill="#4e8793" d="M0 130L89 165 135 152 219 197 312 163 402 206 520 129V273H0"/>
+<path fill="#20566c" d="M0 155L122 202 184 194 299 241 380 211 430 212 520 171V282H0"/>
+<path fill="url(#water)" d="M0 245H520V405H0z"/>
+<path stroke="#ffe9b8" stroke-width="2" opacity=".7" d="M323 253h80m-66 6h54m-49 9h56m-70 7h40m-12 9h20m-12 9h30"/>
+<path fill="#113850" d="M0 184L73 217 131 225 201 255 78 267 0 263M520 216L463 237 398 258 520 269"/>
+<circle cx="260" cy="194" r="37" fill="#102e44" fill-opacity=".8"/><path fill="#fff" d="M252 178v32l24-16z"/>
+<g fill="#fff" font-size="15" font-family="sans-serif"><text x="26" y="352">00:11　 /　 00:36</text><text x="427" y="352">libmpv</text></g>
+<path stroke="#ffffff60" stroke-width="4" d="M26 374H494"/><path stroke="#a3eee2" stroke-width="4" d="M26 374H173"/><circle cx="173" cy="374" r="6" fill="#a3eee2"/>
+</svg><figcaption>播放界面示意 · 非应用截图</figcaption>
+</figure></section>
+<section id="how"><h2>这一版可以测什么？</h2>
+<div class="features"><div><b>01　/　播放</b><h3>同一段视频，切换内核</h3><p>默认使用 libmpv。你可手动选择 AVPlayer，也可模拟解码错误，查看切换后能否从原位置继续。</p></div>
+<div><b>02　/　授权</b><h3>只请求读取文件</h3><p>接入后，登录和同意授权均在 PikPak 页面进行。测试版不请求写入、移动或删除权限。</p></div>
+<div><b>03　/　传输</b><h3>从上次中断处恢复</h3><p>通过开发电脑与 USB 连接下载合成测试数据。测试需要约 2.01 GiB 空间，暂不提供网盘文件离线下载。</p></div></div></section>
+<aside><h2>测试前请了解</h2><p>当前只在指定调试设备上验证，尚未开放下载。请勿提供账号密码、验证码或带签名的播放地址。</p>
+<a href="./privacy.html">查看隐私政策 →</a>　<a href="./terms.html">查看服务条款 →</a></aside></main>
+<footer><div><strong>PikLab</strong> · 独立开发的 HarmonyOS 测试应用<br>与 PikPak 无隶属或官方合作关系。</div><div>开发者　lzm708<br>联系　<a href="mailto:lzm708@hotmail.com">lzm708@hotmail.com</a></div></footer>
+</body>
+</html>
+
